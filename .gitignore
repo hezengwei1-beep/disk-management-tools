@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.so
+.env
+.venv
+venv/
+.DS_Store
+*.log
+*.html
+*.json
+!package.json
+cleanup_script.sh
